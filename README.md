@@ -1,2 +1,2 @@
-# Kidenzz pobre
-e vagabundo
+# BRVirus
+Harmless Windows Brainrot malware
